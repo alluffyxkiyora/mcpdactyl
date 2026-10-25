@@ -1,0 +1,65 @@
+{
+  "name": "mcpdactyl",
+  "version": "0.1.0",
+  "description": "MCP server for the Pterodactyl Panel API, 1.x and 2.0 (Client, Application, Admin, WebSocket). Multi-panel, stdio + HTTP.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MrMirhan/mcpdactyl.git"
+  },
+  "homepage": "https://github.com/MrMirhan/mcpdactyl#readme",
+  "bugs": {
+    "url": "https://github.com/MrMirhan/mcpdactyl/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "pterodactyl",
+    "pterodactyl-api",
+    "game-servers"
+  ],
+  "type": "module",
+  "bin": {
+    "mcpdactyl": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "biome check src worker",
+    "format": "biome format --write src worker",
+    "smoke": "node scripts/smoke.mjs",
+    "smoke:http": "node scripts/smoke-http.mjs",
+    "typecheck:worker": "tsc -p worker/tsconfig.json",
+    "cf:dev": "wrangler dev",
+    "cf:check": "wrangler deploy --dry-run --outdir .wrangler-tmp",
+    "cf:deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "agents": "^0.13.3",
+    "express": "^4.21.2",
+    "ws": "^8.18.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@cloudflare/workers-types": "^4.20260531.1",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.7.0",
+    "@types/ws": "^8.5.12",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0",
+    "wrangler": "^4.95.0"
+  },
+  "packageManager": "pnpm@10.12.1"
+}

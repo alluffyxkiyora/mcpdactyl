@@ -1,0 +1,7 @@
+# pnpm 10 refuses an install that silently skipped a dependency's build script.
+# esbuild's postinstall fetches the platform binary tsup bundles with, and
+# workerd's does the same for the local Cloudflare runtime; nothing else here
+# needs to run code at install time, so nothing else is listed.
+onlyBuiltDependencies:
+  - esbuild
+  - workerd
