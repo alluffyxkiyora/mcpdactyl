@@ -29,5 +29,6 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          packageManager: pnpm # <--- INI YANG DITAMBAHKAN
+          packageManager: pnpm
+          wranglerVersion: '3.91.0'  # <--- INI KUNCI UTAMANYA
           command: deploy
