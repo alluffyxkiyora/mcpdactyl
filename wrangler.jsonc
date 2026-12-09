@@ -8,7 +8,7 @@
     "bindings": [{ "name": "MCP_OBJECT", "class_name": "MCPDactylAgent" }]
   },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["MCPDactylAgent"] }],
-  "kv_namespaces": [{ "binding": "PANELS", "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID" }],
+  "kv_namespaces": [{ "binding": "PANELS", "id": "46e463dc966e49b2b2deb3230b970ed9" }],
   "vars": { "MCPDACTYL_TOOLS": "all" },
   "observability": { "enabled": true }
 }
