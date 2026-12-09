@@ -9,6 +9,6 @@
   },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["MCPDactylAgent"] }],
   "kv_namespaces": [{ "binding": "PANELS", "id": "46e463dc966e49b2b2deb3230b970ed9" }],
-  "vars": { "MCPDACTYL_TOOLS": "all" },
+  "vars": { "MCPDACTYL_TOOLS": "client" },
   "observability": { "enabled": true }
 }
